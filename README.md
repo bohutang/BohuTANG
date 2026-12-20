@@ -9,6 +9,4 @@ Database kernel & AI infra builder. Founder of [Databend Labs](https://github.co
 curl -fsSL https://evot.ai/install | sh
 ```
 
-Previously: ClickHouse & MySQL (TokuDB) contributor · [nessDB](https://github.com/bohutang/nessDB) · [VectorSQL](https://github.com/bohutang/vectorsql)
-
 [bohutang.me](https://bohutang.me) · [X](https://x.com/BohuTANG) · [LinkedIn](https://www.linkedin.com/in/bohutang/)
