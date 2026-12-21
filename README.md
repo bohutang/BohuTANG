@@ -1,12 +1,6 @@
-### Hi, I'm Bohu 👋
-
 Database kernel & AI infra builder. Founder of [Databend Labs](https://github.com/databendlabs) & [evot.ai](https://evot.ai).
 
-- **[Databend](https://github.com/databendlabs/databend)** — Rust data warehouse for AI agents: SQL, vector & full-text search, and branching on object storage.
-- **[Evot](https://github.com/evotai/evot)** — Lightweight, secure coding agent for your terminal (~1k prompt tokens, 4 core tools).
+- [Databend](https://github.com/databendlabs/databend) — Rust warehouse kernel on object storage: vectorized execution, SQL + search, branching.
+- [Evot](https://github.com/evotai/evot) — Coding agent harness in ~1k prompt tokens and 4 tools: `read`, `bash`, `edit`, `write`.
 
-```sh
-curl -fsSL https://evot.ai/install | sh
-```
-
-[bohutang.me](https://bohutang.me) · [X](https://x.com/BohuTANG) · [LinkedIn](https://www.linkedin.com/in/bohutang/)
+[X](https://x.com/BohuTANG) · [LinkedIn](https://www.linkedin.com/in/bohutang/)
